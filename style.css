@@ -1,0 +1,145 @@
+ @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap");
+
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        font-size: 62.5%;
+        font-family: "Poppins", sans-serif;
+      }
+      body {
+        background-color: #1da1f2;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        width: 100vw;
+        height: 100vh;
+      }
+      .card {
+        display: flex;
+        width: 60rem;
+        height: 48rem;
+        align-items: center;
+        flex-direction: column;
+        justify-content: center;
+ box-shadow:rgba(91 186 236 / 72%) 0rem 0rem 2rem 2rem;
+    background-color: rgb(75 153 205);
+        border-radius: 2rem;
+      }
+      .card-img {
+        width: 25rem;
+        height: 25rem;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        overflow: hidden;
+        object-fit: cover;
+        border: 1px solid black;
+      }
+      .card-img img {
+        width: 90%;
+        border-radius: 50%;
+        border: 10px solid white;
+      }
+      .card-img::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 0;
+        height: 100%;
+        background-color: aqua;
+        border-radius: 50%;
+
+        transition: 0.5s;
+      }
+      .card-img:hover::before {
+        width: 100%;
+        opacity: 0.2;
+      }
+      .card-name {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    
+      }
+      .card-name h3 {
+        font-size: 2.5rem;
+        color: #11203d;
+        margin: 0.5rem;
+      }
+      .card-name h4 {
+        font-size: 2rem;
+        color: rgb(212, 198, 198);
+        -webkit-text-stroke: black 1px;
+      }
+      .card-icons{
+        display: flex;
+      }
+      /* .card-icons .link{
+       font-size: 2rem;
+       margin-left: 1rem;
+       color: white;
+              
+      } */
+       .card-icons{
+        padding: 1.5rem;
+       }
+      .card-icons a{
+        font-size: 2rem;
+       margin-left: 1rem;
+       color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        
+        width: 5rem;
+        position: relative;
+        height: 5rem;
+        border-radius: 50%;
+        
+        border: 1px solid white;
+ z-index: 1;
+ 
+      }
+       .card-icons a::before{
+        content: '';
+        position: absolute;
+     top: 0;
+        bottom: 0;
+        width: 0;
+        height: 100%;
+        background-color: rgb(21, 22, 14);
+        border-radius: 50%;
+        z-index: -1;
+        transition: .4s;
+       }
+       .card-icons a:hover::before{
+        width: 100%;
+       }
+       @media (max-width:862px){
+        html{
+          font-size: 55%;
+        }
+        .card{
+          width:55rem ;
+          
+        }
+       }
+        @media (max-width:566px){
+        html{
+          font-size: 42%;
+          width: 52rem;
+        }
+       }
+        @media (max-width:371px){
+          .card{
+            height: 100%;
+          }
+        }
+    
